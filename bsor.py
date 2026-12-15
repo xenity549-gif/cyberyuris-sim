@@ -13,7 +13,7 @@ CUT = "<????f3fiff3f3fffff"
 def write(path, info, frames, notes, walls=(), heights=()):
 
     if len(info["platform"].encode("utf-8")) not in (5, 6, 8):
-        raise ValueError("platform must be 5, 6 or 8 bytes long, or BeatLeader cannot open the replay")
+        raise ValueError("platform must be 5, 6 or 8 bytes long or bl wont let me open the replay :(")
     out = bytearray(struct.pack("<iB", MAGIC, 1))
 
     out.append(0)
