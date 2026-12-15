@@ -1,0 +1,4 @@
+numpy
+torch
+numba
+python sim.py "replay.bsor" "path\to\map folder" --difficulty ExpertPlus --modifier SF
